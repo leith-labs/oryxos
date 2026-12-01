@@ -28,4 +28,14 @@
             <artifactId>picocli</artifactId>
         </dependency>
     </dependencies>
+
+    <build>
+        <resources>
+            <!-- 过滤 version.properties，注入 project.version 与构建时间 -->
+            <resource>
+                <directory>src/main/resources</directory>
+                <filtering>true</filtering>
+            </resource>
+        </resources>
+    </build>
 </project>

@@ -60,7 +60,7 @@
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
                 <configuration>
-                    <mainClass>io.oryxos.boot.OryxosApplication</mainClass>
+                    <mainClass>io.oryxos.cli.OryxOsCli</mainClass>
                 </configuration>
                 <executions>
                     <execution>
