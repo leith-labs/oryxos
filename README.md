@@ -1,6 +1,6 @@
 <div align="center">
 
-# OryxOS
+<img src="docs/images/logo.svg" alt="OryxOS" width="360">
 
 **Java 原生、面向企业私有部署的 Agent OS**
 
